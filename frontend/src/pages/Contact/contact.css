@@ -1,0 +1,87 @@
+.top{
+    
+     text-align: center;
+     margin-top: 50px;
+
+}
+.contacts{
+    display: flex;
+    width:90px;
+    margin-top: 20px;
+    
+}
+.contactsall{
+    background-color: rgb(35, 46, 16);
+    height: 150px;
+    color: white;
+    text-align: center;
+     margin-top: 20px;
+    
+    
+}
+.contact{
+     display: flex;
+     gap:90px;
+     padding-left: 150px;
+     
+}
+.linkin{
+    height:30px;
+  width:200px;
+  background-color: rgb(250, 250, 78);
+  border-radius: 30px;
+  padding-top: 10px;
+
+}
+.linkin:hover{
+    
+  background-color: beige;
+  
+
+}
+.email{
+    height:30px;
+  width:200px;
+  background-color: rgb(250, 250, 78);
+  border-radius: 30px;
+  padding-top: 10px;
+
+}
+.email:hover{
+    
+  background-color: beige;
+  color: #0077b5;
+  
+
+}
+.phone{
+    height:30px;
+  width:200px;
+  background-color: rgb(250, 250, 78);
+  border-radius: 30px;
+  padding-top: 10px;
+
+}
+.phone:hover{
+    
+  background-color: beige;
+  color: #0077b5;
+  
+
+}
+a {
+  color: #0077b5;              /* LinkedIn blue */
+  text-decoration: none;       /* remove underline by default */
+  font-weight: bold;
+  transition: all 0.3s ease;/* smooth animation */
+  height:30px;
+  width:60px;
+  
+}
+
+a:hover {
+  color: #005582;              /* darker blue on hover */
+  text-decoration: underline;  /* underline appears */
+  transform: scale(1.05);      /* slight zoom effect */
+}
+

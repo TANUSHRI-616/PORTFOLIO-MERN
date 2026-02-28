@@ -1,0 +1,94 @@
+.tech {
+    margin-left: 90px;
+    align-content: center;
+    text-align: center;
+
+
+}
+
+.languages {
+    display: flex;
+    margin-left: 120px;
+    justify-content: center;
+
+}
+
+.pgm {
+    padding: 50px;
+    height: 100px;
+    width: 100px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+
+
+}
+
+.pgm:hover {
+    background-color: rgb(29, 8, 135);
+    border-radius: 30px;
+    color: azure;
+    transition-duration: 1000ms;
+}
+
+.pgm p {
+    text-align: center;
+}
+
+.web {
+    display: flex;
+    padding-left: 20px;
+    padding-top: 0;
+    margin-left: 100px;
+
+}
+
+.tool {
+
+    margin-top: 50px;
+    height: 180px;
+    width: 250px;
+    padding-top: 20px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    padding-right: 10px;
+
+
+}
+
+.tool:hover {
+    background-color: rgb(29, 8, 135);
+    border-radius: 30px;
+    color: azure;
+    transition-duration: 1000ms;
+}
+
+.tech h1 {
+    font-size: xx-large;
+    background-color: black;
+    color: azure;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.tech h2 {
+    background-color: rgb(127, 153, 255);
+    height: 50px;
+    width: 400px;
+    padding-top: 15px;
+    align-items: center;
+    justify-self: center;
+    border-width: 10cm;
+    border-color: black;
+    
+
+}
+
+.tech h2:hover {
+    background-color: rgb(127, 153, 255);
+    height: 50px;
+    width: 400px;
+    padding-top: 15px;
+    align-items: center;
+    justify-self: center;
+    border-radius: 30px;
+    transition-duration: 500ms;
+
+}

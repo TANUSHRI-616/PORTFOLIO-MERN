@@ -1,0 +1,22 @@
+.home-container {
+    height: 300px;
+    margin-left: 120px;
+    color: white;
+    background-color: black;
+    font-family: 'Roboto Mono', monospace;
+
+
+}
+
+.home-content h2 {
+    padding: 10px;
+    padding-top: 90px;
+    margin-left: 120px;
+
+}
+
+.home-content h1 {
+    color: yellow;
+    padding: 10px;
+    margin-left: 120px;
+}
