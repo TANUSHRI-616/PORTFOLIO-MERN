@@ -5,7 +5,7 @@ const Internship = () => {
   const [interns, setinterns] = useState([]);
 
   useEffect(() => {
-    fetch("https://portfolio-mern-e3am.onrender.com")
+    fetch("https://portfolio-mern-e3am.onrender.com/api/internship")
       .then((res) => res.json())
       .then((data) => setinterns(data))
       .catch((err) => console.error(err));

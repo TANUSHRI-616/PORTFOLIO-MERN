@@ -29,7 +29,7 @@ const Techstack = () => {
   const [tech, setTech] = useState([]);
 
   useEffect(() => {
-    fetch("https://portfolio-mern-e3am.onrender.com")
+    fetch("https://portfolio-mern-e3am.onrender.com/api/tech")
       .then((res) => res.json())
       .then((data) => setTech(data))
       .catch((err) => console.error(err));
