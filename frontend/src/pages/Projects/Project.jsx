@@ -5,7 +5,7 @@ const Project = () => {
   const [projects, setProjects] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/project")
+    fetch("https://portfolio-mern-e3am.onrender.com")
       .then((res) => res.json())
       .then((data) => setProjects(data))
       .catch((err) => console.error(err));

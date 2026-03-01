@@ -7,7 +7,7 @@ const Contact = () => {
   const [contacts, setContacts] = useState([]);
   
     useEffect(() => {
-      fetch("http://localhost:5000/api/contact")
+      fetch("https://portfolio-mern-e3am.onrender.com")
         .then((res) => res.json())
         .then((data) => setContacts(data))
         .catch((err) => console.error(err));

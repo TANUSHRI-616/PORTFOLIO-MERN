@@ -6,7 +6,7 @@ const Education = () => {
   const [edu, setEdu] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/education")
+    fetch("https://portfolio-mern-e3am.onrender.com")
       .then((res) => res.json())
       .then((data) => setEdu(data))
       .catch((err) => console.error(err));
